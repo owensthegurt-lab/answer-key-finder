@@ -1,0 +1,6 @@
+flask
+duckduckgo-search
+pytesseract
+pillow
+docx2txt
+gunicorn
